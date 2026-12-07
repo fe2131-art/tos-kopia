@@ -1,0 +1,85 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: kopia/kopia:0.23.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The image splits its state over four paths (see the image's
+      # own env defaults KOPIA_CONFIG_PATH / KOPIA_LOG_DIR /
+      # KOPIA_CACHE_DIRECTORY, and the repository path from the
+      # upstream Docker docs). All four are subdirectories of the
+      # single TOS data folder, so nothing outside it is touched:
+      # - config/ holds repository.config (where the server points)
+      #   and, once a repository is created, the persisted repository
+      #   password (repository.config.kopia-password, mode 0600).
+      # - cache/ is the content cache (survives restarts, so the
+      #   server does not re-download index blobs after a reboot).
+      # - logs/ holds the server and content logs.
+      # - repository/ is the backup repository itself (encrypted,
+      #   deduplicated snapshot data, created from the web UI).
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/app/config
+      - /Volume1/DockerAppData/__APP_ID__/data/cache:/app/cache
+      - /Volume1/DockerAppData/__APP_ID__/data/logs:/app/logs
+      - /Volume1/DockerAppData/__APP_ID__/data/repository:/repository
+    # Web UI only (the server listens on 51515 by default).
+    # No other port is published (the single-port policy, same as
+    # the other apps). The repository server is reached by Kopia
+    # clients over this same port.
+    ports:
+      - "18111:51515"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Persist the repository password the user chooses in the web
+      # UI (KOPIA_PERSIST_CREDENTIALS_ON_CONNECT, documented upstream
+      # env var). Without it, the server cannot start once a
+      # repository exists: it prompts for the password on stdin and
+      # exits (verified live, see the research file). With it, the
+      # password is stored in repository.config.kopia-password
+      # (mode 0600, inside the TOS data folder) at creation time,
+      # and restarts reconnect automatically (verified live).
+      # No KOPIA_PASSWORD is set here: the repository password is
+      # the user's own, chosen in the web UI, never a baked-in
+      # default.
+      - KOPIA_PERSIST_CREDENTIALS_ON_CONNECT=true
+    # No user: field — the image runs as root by design (no User in
+    # the image config) and the entrypoint is the kopia binary
+    # itself, so the package leaves the image's own user alone
+    # (same reasoning as Adminer #28 / Gitea #5).
+    command:
+      # server start serves the web UI and the repository server.
+      # --insecure serves plain HTTP: the UI is for the local
+      # network only (same as the other apps' http UIs). The server
+      # boots with no repository configured and the user creates
+      # one from the web UI (Create Repository, Filesystem,
+      # path /repository) — no CLI step and no config file is
+      # needed (verified live, see the research file).
+      # The control user is the login for the web UI; the default
+      # password is disclosed in the .lang and must be changed
+      # immediately (kopia server users set admin).
+      - server
+      - start
+      - --insecure
+      - --address=0.0.0.0:51515
+      - --server-username=admin
+      - --server-password=kopia
+      - --server-control-username=admin
+      - --server-control-password=kopia
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config. The image is
+      # Ubuntu-based and ships curl (verified live), so the probe
+      # is a curl GET of the UI index with the default login
+      # (no-auth / answers 401; with the login it answers 200 as
+      # soon as the server is up). start_period is 60s; the server
+      # listens ~5s after start.
+      test: ["CMD", "curl", "-fs", "-u", "admin:kopia", "http://127.0.0.1:51515/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18111
+    protocol: http

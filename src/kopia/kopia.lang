@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Kopia TOS 7 Docker application.
+# File name MUST be: kopia.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia 是为 TerraMaster NAS 打造的快速加密备份工具。它运行 Kopia 仓库服务器：用电脑上的 Kopia 客户端连接，即可备份到 NAS，也可在网页界面中对容器内的路径做快照。数据在存储前会去重、压缩并加密。基于 Kopia 官方 Docker 镜像（Apache License 2.0）打包。首次使用时，在网页界面中用自选密码创建仓库（Filesystem，路径 /repository），重启后服务器会自动重新连接。默认登录为 admin / kopia，请立即更改（kopia server users set admin）。网页界面为本地网络专用的纯 HTTP；请妥善保管仓库密码，遗失后备份无法恢复。"
+
+[zh-hk]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia 是為 TerraMaster NAS 打造的快速加密備份工具。它運行 Kopia 倉庫伺服器：用電腦上的 Kopia 客戶端連接，即可備份到 NAS，也可在網頁介面中對容器內的路徑做快照。資料在儲存前會去重、壓縮並加密。基於 Kopia 官方 Docker 映像（Apache License 2.0）打包。首次使用時，在網頁介面中用自選密碼建立倉庫（Filesystem，路徑 /repository），重新啟動後伺服器會自動重新連接。預設登入為 admin / kopia，請立即更改（kopia server users set admin）。網頁介面為本地網路專用的純 HTTP；請妥善保管倉庫密碼，遺失後備份無法恢復。"
+
+[en-us]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia is a fast, encrypted backup tool for your TerraMaster NAS. It runs a Kopia repository server: connect Kopia clients from your computers to back up to your NAS, or snapshot paths inside the container from the web UI. Data is deduplicated, compressed and encrypted before it is stored. Packaged from the official Kopia Docker image (Apache License 2.0). First run: create a repository in the web UI with a password you choose (Filesystem, path /repository); the server reconnects automatically after restarts. Default login is admin / kopia — change it immediately with 'kopia server users set admin'. The web UI is plain HTTP for your local network only; keep your repository password safe, as lost passwords cannot recover backups."
+
+[ko-kr]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia는 TerraMaster NAS를 위한 빠르고 암호화된 백업 도구입니다. Kopia 리포지토리 서버로 동작합니다. 컴퓨터의 Kopia 클라이언트를 연결해 NAS에 백업하거나, 웹 UI에서 컨테이너 안의 경로를 스냅샷할 수 있습니다. 데이터는 저장 전에 중복 제거, 압축, 암호화됩니다. 공식 Kopia Docker 이미지(Apache License 2.0)를 기반으로 패키징되었습니다. 처음 실행할 때는 웹 UI에서 직접 선택한 비밀번호로 리포지토리를 만드세요(Filesystem, 경로 /repository). 다시 시작하면 서버가 자동으로 다시 연결됩니다. 기본 로그인은 admin / kopia이며, 'kopia server users set admin'으로 즉시 변경하세요. 웹 UI는 로컬 네트워크 전용 일반 HTTP입니다. 리포지토리 비밀번호를 분실하면 백업을 복구할 수 없으니 안전하게 보관하세요."
+
+[ja-jp]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia は TerraMaster NAS 向けの高速な暗号化バックアップツールです。Kopia リポジトリサーバとして動作し、パソコンの Kopia クライアントを接続して NAS へバックアップしたり、Web UI からコンテナ内のパスをスナップショットしたりできます。データは保存前に重複排除・圧縮・暗号化されます。公式 Kopia Docker イメージ（Apache License 2.0）を基にパッケージ化しました。初回は Web UI で自分で選んだパスワードでリポジトリを作成してください（Filesystem、パス /repository）。再起動後はサーバが自動で再接続します。既定のログインは admin / kopia です。'kopia server users set admin' で直ちに変更してください。Web UI はローカルネットワーク専用の平文 HTTP です。リポジトリのパスワードを紛失するとバックアップは復旧できないため大切に保管してください。"
+
+[de-de]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia ist ein schnelles, verschlüsseltes Backup-Tool für Ihr TerraMaster NAS. Es betreibt einen Kopia-Repository-Server: Verbinden Sie Kopia-Clients von Ihren Computern, um auf Ihr NAS zu sichern, oder erstellen Sie Snapshots von Pfaden im Container über die Weboberfläche. Daten werden vor dem Speichern dedupliziert, komprimiert und verschlüsselt. Paketiert aus dem offiziellen Kopia-Docker-Image (Apache License 2.0). Beim ersten Start: Legen Sie in der Weboberfläche ein Repository mit einem selbst gewählten Passwort an (Filesystem, Pfad /repository); der Server verbindet sich nach Neustarts automatisch wieder. Standard-Login ist admin / kopia — ändern Sie es sofort mit 'kopia server users set admin'. Die Weboberfläche ist reines HTTP nur für Ihr lokales Netzwerk; bewahren Sie Ihr Repository-Passwort sicher auf, denn bei Verlust können Backups nicht wiederhergestellt werden."
+
+[fr-fr]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia est un outil de sauvegarde rapide et chiffré pour votre NAS TerraMaster. Il fait tourner un serveur de dépôt Kopia : connectez les clients Kopia de vos ordinateurs pour sauvegarder vers votre NAS, ou prenez des instantanés de chemins dans le conteneur depuis l'interface web. Les données sont dédupliquées, compressées et chiffrées avant stockage. Package créé à partir de l'image Docker officielle Kopia (licence Apache 2.0). Premier lancement : créez un dépôt dans l'interface web avec un mot de passe de votre choix (Filesystem, chemin /repository) ; le serveur se reconnecte automatiquement après les redémarrages. L'identifiant par défaut est admin / kopia — changez-le immédiatement avec « kopia server users set admin ». L'interface web est en HTTP simple, réservée à votre réseau local ; conservez précieusement le mot de passe du dépôt, car sa perte rend les sauvegardes irrécupérables."
+
+[it-it]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia è uno strumento di backup veloce e cifrato per il tuo NAS TerraMaster. Esegue un server di repository Kopia: collega i client Kopia dai tuoi computer per eseguire il backup sul NAS, oppure crea snapshot di percorsi all'interno del container dall'interfaccia web. I dati vengono deduplicati, compressi e cifrati prima di essere archiviati. Pacchetto basato sull'immagine Docker ufficiale di Kopia (Apache License 2.0). Al primo avvio: crea un repository nell'interfaccia web con una password a tua scelta (Filesystem, percorso /repository); il server si riconnette automaticamente dopo i riavvii. L'accesso predefinito è admin / kopia: cambialo subito con 'kopia server users set admin'. L'interfaccia web è in semplice HTTP, solo per la rete locale; custodisci con cura la password del repository, perché se la perdi i backup non sono recuperabili."
+
+[es-es]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia es una herramienta de copia de seguridad rápida y cifrada para tu NAS TerraMaster. Ejecuta un servidor de repositorio Kopia: conecta clientes Kopia desde tus ordenadores para hacer copias en el NAS, o crea instantáneas de rutas dentro del contenedor desde la interfaz web. Los datos se deduplican, comprimen y cifran antes de guardarse. Empaquetado desde la imagen Docker oficial de Kopia (Apache License 2.0). Primer uso: crea un repositorio en la interfaz web con una contraseña que elijas (Filesystem, ruta /repository); el servidor se reconecta automáticamente tras los reinicios. El acceso predeterminado es admin / kopia; cámbialo de inmediato con 'kopia server users set admin'. La interfaz web es HTTP sin cifrar, solo para tu red local; guarda bien la contraseña del repositorio, porque si se pierde las copias no se pueden recuperar."
+
+[hu-hu]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "A Kopia gyors, titkosított biztonsági mentési eszköz a TerraMaster NAS-hoz. Kopia-tárolószerverként működik: csatlakoztassa számítógépei Kopia-klienseit, hogy a NAS-ra mentsen, vagy készítsen pillanatképeket a tárolón belüli útvonalakról a webes felületről. Az adatok tárolás előtt deduplikálva, tömörítve és titkosítva lesznek. A hivatalos Kopia Docker-kép (Apache License 2.0) alapján csomagolva. Első indításkor hozzon létre egy tárolót a webes felületen egy saját választott jelszóval (Filesystem, elérési út /repository); a kiszolgáló újraindítás után automatikusan újracsatlakozik. Az alapértelmezett belépés admin / kopia — azonnal változtassa meg a 'kopia server users set admin' paranccsal. A webes felület sima HTTP, csak a helyi hálózatra; őrizze meg biztonságos helyen a tároló jelszavát, mert elvesztése esetén a mentések nem állíthatók helyre."
+
+[pl-pl]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia to szybkie, szyfrowane narzędzie do tworzenia kopii zapasowych dla Twojego NAS-a TerraMaster. Działa jako serwer repozytorium Kopia: podłącz klientów Kopia ze swoich komputerów, aby tworzyć kopie na NAS, albo rób migawki ścieżek wewnątrz kontenera z interfejsu webowego. Dane są deduplikowane, kompresowane i szyfrowane przed zapisem. Spakietowane z oficjalnego obrazu Docker Kopia (Apache License 2.0). Przy pierwszym uruchomieniu utwórz repozytorium w interfejsie webowym z hasłem wybranym przez siebie (Filesystem, ścieżka /repository); serwer łączy się automatycznie po ponownych uruchomieniach. Domyślne logowanie to admin / kopia — zmień je natychmiast poleceniem 'kopia server users set admin'. Interfejs webowy to zwykłe HTTP, tylko dla sieci lokalnej; przechowuj hasło repozytorium w bezpiecznym miejscu, bo po jego utracie kopii nie da się odzyskać."
+
+[tr-tr]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia, TerraMaster NAS'ınız için hızlı ve şifreli bir yedekleme aracıdır. Bir Kopia depo sunucusu olarak çalışır: bilgisayarlarınızdaki Kopia istemcilerini bağlayarak NAS'ınıza yedek alın veya web arayüzünden kapsayıcı içindeki yolların anlık görüntülerini oluşturun. Veriler saklanmadan önce tekilleştirilir, sıkıştırılır ve şifrelenir. Resmî Kopia Docker görüntüsünden (Apache License 2.0) paketlenmiştir. İlk çalıştırmada web arayüzünde kendi seçtiğiniz bir parolayla bir depo oluşturun (Filesystem, yol /repository); sunucu yeniden başlatmalardan sonra otomatik olarak yeniden bağlanır. Varsayılan giriş admin / kopia'dır — 'kopia server users set admin' ile hemen değiştirin. Web arayüzü yalnızca yerel ağınız için düz HTTP'dir; depo parolanızı güvenli saklayın, kaybolursa yedekler kurtarılamaz."
+
+[ru-ru]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia — быстрый инструмент резервного копирования с шифрованием для вашего NAS TerraMaster. Он работает как сервер репозитория Kopia: подключайте клиенты Kopia со своих компьютеров для резервного копирования на NAS или создавайте снимки путей внутри контейнера через веб-интерфейс. Данные перед сохранением дедуплицируются, сжимаются и шифруются. Собрано из официального Docker-образа Kopia (Apache License 2.0). При первом запуске создайте репозиторий в веб-интерфейсе с выбранным вами паролем (Filesystem, путь /repository); после перезапусков сервер подключается автоматически. Вход по умолчанию — admin / kopia, немедленно измените его командой 'kopia server users set admin'. Веб-интерфейс — обычный HTTP только для локальной сети; бережно храните пароль репозитория: при его утрате резервные копии восстановить нельзя."
+
+[pt-pt]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "O Kopia é uma ferramenta de cópia de segurança rápida e cifrada para o seu NAS TerraMaster. Funciona como servidor de repositório Kopia: ligue os clientes Kopia dos seus computadores para fazer cópias para o NAS, ou crie instantâneos de caminhos dentro do contentor a partir da interface web. Os dados são deduplicados, comprimidos e cifrados antes de serem guardados. Empacotado a partir da imagem Docker oficial do Kopia (Apache License 2.0). Na primeira execução, crie um repositório na interface web com uma palavra-passe à sua escolha (Filesystem, caminho /repository); o servidor volta a ligar-se automaticamente após reinícios. O acesso predefinido é admin / kopia — altere-o de imediato com 'kopia server users set admin'. A interface web é HTTP simples, apenas para a sua rede local; guarde bem a palavra-passe do repositório, pois se a perder as cópias não podem ser recuperadas."
+
+[cs-cz]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia je rychlý šifrovaný nástroj pro zálohování pro váš NAS TerraMaster. Funguje jako server úložiště Kopia: připojte klienty Kopia ze svých počítačů a zálohujte na NAS, nebo vytvářejte snímky cest uvnitř kontejneru z webového rozhraní. Data se před uložením deduplikují, komprimují a šifrují. Zabaleno z oficiálního Docker obrazu Kopia (Apache License 2.0). Při prvním spuštění vytvořte ve webovém rozhraní úložiště s heslem podle vlastní volby (Filesystem, cesta /repository); server se po restartech připojí automaticky. Výchozí přihlášení je admin / kopia — okamžitě je změňte příkazem 'kopia server users set admin'. Webové rozhraní je prosté HTTP pouze pro místní síť; heslo úložiště pečlivě uschovejte, protože při jeho ztrátě nelze zálohy obnovit."
+
+[da-dk]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia er et hurtigt, krypteret backupværktøj til din TerraMaster NAS. Det kører som en Kopia-repositoryserver: Forbind Kopia-klienter fra dine computere for at tage backup til din NAS, eller tag snapshots af stier inde i containeren fra webgrænsefladen. Data deduplikeres, komprimeres og krypteres før lagring. Pakket fra det officielle Kopia Docker-image (Apache License 2.0). Ved første kørsel: Opret et repository i webgrænsefladen med en adgangskode, du selv vælger (Filesystem, sti /repository); serveren genopretter automatisk forbindelsen efter genstart. Standardlogin er admin / kopia — skift det straks med 'kopia server users set admin'. Webgrænsefladen er almindelig HTTP kun til dit lokale netværk; opbevar din repositoryadgangskode sikkert, for hvis den mistes, kan dine backups ikke gendannes."
+
+[nl-nl]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia is een snelle, versleutelde back-uptool voor uw TerraMaster NAS. Het draait als Kopia-repositoryserver: verbind Kopia-clients vanaf uw computers om back-ups naar uw NAS te maken, of maak snapshots van paden in de container via de webinterface. Gegevens worden ontdubbeld, gecomprimeerd en versleuteld voordat ze worden opgeslagen. Verpakt vanuit de officiële Kopia Docker-image (Apache License 2.0). Bij het eerste gebruik: maak een repository in de webinterface met een wachtwoord naar keuze (Filesystem, pad /repository); de server maakt na herstarts automatisch opnieuw verbinding. De standaardlogin is admin / kopia — wijzig deze onmiddellijk met 'kopia server users set admin'. De webinterface is gewone HTTP, alleen voor uw lokale netwerk; bewaar uw repositorywachtwoord veilig, want bij verlies kunnen back-ups niet worden hersteld."
+
+[nb-no]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia er et raskt, kryptert sikkerhetskopieringsverktøy for din TerraMaster NAS. Det kjører som en Kopia-repositoryserver: Koble til Kopia-klienter fra datamaskinene dine for å ta sikkerhetskopi til NAS-en, eller ta øyeblikksbilder av stier inne i containeren fra webgrensesnittet. Data dedupliseres, komprimeres og krypteres før lagring. Pakket fra det offisielle Kopia Docker-imaget (Apache License 2.0). Ved første kjøring: Opprett et repository i webgrensesnittet med et passord du velger selv (Filesystem, sti /repository); serveren kobler seg til automatisk igjen etter omstart. Standardinnlogging er admin / kopia — endre den umiddelbart med 'kopia server users set admin'. Webgrensesnittet er ren HTTP kun for ditt lokale nettverk; oppbevar repositorypassordet trygt, for ved tap kan ikke sikkerhetskopiene gjenopprettes."
+
+[sv-se]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia är ett snabbt, krypterat säkerhetskopieringsverktyg för din TerraMaster NAS. Det körs som en Kopia-repositoryserver: Anslut Kopia-klienter från dina datorer för att säkerhetskopiera till din NAS, eller ta ögonblicksbilder av sökvägar i containern från webbgränssnittet. Data dedupliceras, komprimeras och krypteras innan de lagras. Paketerat från den officiella Kopia Docker-avbildningen (Apache License 2.0). Vid första körningen: Skapa ett repository i webbgränssnittet med ett lösenord du väljer själv (Filesystem, sökväg /repository); servern återansluter automatiskt efter omstarter. Standardinloggningen är admin / kopia — ändra den omedelbart med 'kopia server users set admin'. Webbgränssnittet är vanlig HTTP endast för ditt lokala nätverk; förvara ditt repositorylösenord säkert, för om det förloras kan säkerhetskopiorna inte återställas."
+
+[el-gr]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Το Kopia είναι ένα γρήγορο, κρυπτογραφημένο εργαλείο αντιγράφων ασφαλείας για το TerraMaster NAS σας. Λειτουργεί ως διακομιστής αποθετηρίου Kopia: συνδέστε πελάτες Kopia από τους υπολογιστές σας για αντίγραφα ασφαλείας στο NAS ή τραβήξτε στιγμιότυπα διαδρομών μέσα στο container από τη διεπαφή ιστού. Τα δεδομένα απαλλάσσονται από διπλότυπα, συμπιέζονται και κρυπτογραφούνται πριν αποθηκευτούν. Συσκευασμένο από την επίσημη εικόνα Docker του Kopia (Apache License 2.0). Κατά την πρώτη εκτέλεση: δημιουργήστε ένα αποθετήριο στη διεπαφή ιστού με έναν κωδικό της επιλογής σας (Filesystem, διαδρομή /repository). Ο διακομιστής επανασυνδέεται αυτόματα μετά από επανεκκινήσεις. Η προεπιλεγμένη σύνδεση είναι admin / kopia — αλλάξτε την αμέσως με την εντολή 'kopia server users set admin'. Η διεπαφή ιστού είναι απλό HTTP μόνο για το τοπικό σας δίκτυο. Φυλάξτε με ασφάλεια τον κωδικό του αποθετηρίου, γιατί αν χαθεί τα αντίγραφα ασφαλείας δεν μπορούν να ανακτηθούν."
+
+[ro-ro]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia este un instrument rapid de backup criptat pentru NAS-ul dumneavoastră TerraMaster. Funcționează ca server de depozit Kopia: conectați clienți Kopia de pe computerele dumneavoastră pentru a face backup pe NAS sau creați instantanee ale căilor din container din interfața web. Datele sunt deduplicate, comprimate și criptate înainte de stocare. Împachetat din imaginea Docker oficială Kopia (Apache License 2.0). La prima rulare: creați un depozit în interfața web cu o parolă aleasă de dumneavoastră (Filesystem, calea /repository); serverul se reconectează automat după reporniri. Autentificarea implicită este admin / kopia — schimbați-o imediat cu 'kopia server users set admin'. Interfața web este HTTP simplu, doar pentru rețeaua locală; păstrați în siguranță parola depozitului, deoarece, dacă o pierdeți, copiile de rezervă nu mai pot fi recuperate."
+
+[th-th]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia เป็นเครื่องมือสำรองข้อมูลที่รวดเร็วและเข้ารหัสสำหรับ TerraMaster NAS ของคุณ ทำหน้าที่เป็นเซิร์ฟเวอร์ที่เก็บข้อมูล Kopia: เชื่อมต่อไคลเอนต์ Kopia จากคอมพิวเตอร์ของคุณเพื่อสำรองข้อมูลไปยัง NAS หรือสร้างสแนปช็อตของเส้นทางภายในคอนเทนเนอร์จากเว็บ UI ข้อมูลจะถูกกำจัดรายการซ้ำ บีบอัด และเข้ารหัสก่อนจัดเก็บ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Kopia (Apache License 2.0) เมื่อใช้งานครั้งแรก: สร้างที่เก็บข้อมูลในเว็บ UI ด้วยรหัสผ่านที่คุณเลือก (Filesystem เส้นทาง /repository) เซิร์ฟเวอร์จะเชื่อมต่อใหม่อัตโนมัติหลังการรีสตาร์ต การเข้าสู่ระบบเริ่มต้นคือ admin / kopia — โปรดเปลี่ยนทันทีด้วยคำสั่ง 'kopia server users set admin' เว็บ UI เป็น HTTP ธรรมดาสำหรับเครือข่ายท้องถิ่นเท่านั้น โปรดเก็บรหัสผ่านที่เก็บข้อมูลไว้อย่างปลอดภัย เพราะหากทำหายจะไม่สามารถกู้คืนข้อมูลสำรองได้"
+
+[vi-vn]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia là công cụ sao lưu nhanh, được mã hóa cho NAS TerraMaster của bạn. Nó chạy dưới dạng máy chủ kho lưu trữ Kopia: kết nối các máy khách Kopia từ máy tính của bạn để sao lưu lên NAS, hoặc tạo ảnh chụp nhanh các đường dẫn bên trong container từ giao diện web. Dữ liệu được khử trùng lặp, nén và mã hóa trước khi lưu trữ. Được đóng gói từ image Docker chính thức của Kopia (Apache License 2.0). Lần chạy đầu tiên: tạo một kho lưu trữ trong giao diện web với mật khẩu do bạn chọn (Filesystem, đường dẫn /repository); máy chủ sẽ tự động kết nối lại sau khi khởi động lại. Thông tin đăng nhập mặc định là admin / kopia — hãy đổi ngay bằng lệnh 'kopia server users set admin'. Giao diện web là HTTP thuần túy, chỉ dùng cho mạng nội bộ của bạn; hãy giữ mật khẩu kho lưu trữ cẩn thận, vì nếu mất thì không thể khôi phục các bản sao lưu."
+
+[id-id]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia adalah alat pencadangan cepat dan terenkripsi untuk NAS TerraMaster Anda. Alat ini berjalan sebagai server repositori Kopia: hubungkan klien Kopia dari komputer Anda untuk mencadangkan ke NAS, atau buat snapshot jalur di dalam container dari UI web. Data dideduplikasi, dikompresi, dan dienkripsi sebelum disimpan. Dikemas dari image Docker resmi Kopia (Apache License 2.0). Saat pertama kali dijalankan: buat repositori di UI web dengan kata sandi pilihan Anda (Filesystem, jalur /repository); server akan terhubung kembali secara otomatis setelah dimulai ulang. Login bawaan adalah admin / kopia — segera ubah dengan 'kopia server users set admin'. UI web adalah HTTP biasa, hanya untuk jaringan lokal Anda; simpan kata sandi repositori Anda dengan aman, karena jika hilang, cadangan tidak dapat dipulihkan."
+
+[ar-sa]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia أداة نسخ احتياطي سريعة ومشفّرة لجهاز TerraMaster NAS الخاص بك. يعمل كخادم مستودع Kopia: صِل عملاء Kopia من أجهزة الكمبيوتر لديك للنسخ الاحتياطي إلى جهاز NAS، أو أنشئ لقطات لمسارات داخل الحاوية من واجهة الويب. تتم إزالة تكرار البيانات وضغطها وتشفيرها قبل تخزينها. تم تجميعه من صورة Docker الرسمية لـ Kopia (Apache License 2.0). عند التشغيل الأول: أنشئ مستودعًا في واجهة الويب بكلمة مرور تختارها (Filesystem، المسار /repository)؛ ويعيد الخادم الاتصال تلقائيًا بعد إعادة التشغيل. تسجيل الدخول الافتراضي هو admin / kopia — غيّره فورًا باستخدام الأمر 'kopia server users set admin'. واجهة الويب هي HTTP عادي لشبكتك المحلية فقط؛ احتفظ بكلمة مرور المستودع في مكان آمن، فإذا فقدتها لا يمكن استعادة النسخ الاحتياطية."
+
+[he-il]
+name = "Kopia"
+auth = "__PUBLISHER__"
+descript = "Kopia הוא כלי גיבוי מהיר ומוצפן עבור ה-NAS TerraMaster שלך. הוא פועל כשרת מאגר Kopia: חבר לקוחות Kopia מהמחשבים שלך כדי לגבות אל ה-NAS, או צור תמונות מצב של נתיבים בתוך המכולה מממשק האינטרנט. הנתונים עוברים ביטול כפילויות, דחיסה והצפנה לפני האחסון. נארז מתמונת ה-Docker הרשמית של Kopia (Apache License 2.0). בהפעלה הראשונה: צור מאגר בממשק האינטרנט עם סיסמה לבחירתך (Filesystem, נתיב /repository); השרת מתחבר מחדש אוטומטית לאחר הפעלות מחדש. פרטי הכניסה המוגדרים כברירת מחדל הם admin / kopia — שנה אותם מיד עם הפקודה 'kopia server users set admin'. ממשק האינטרנט הוא HTTP רגיל, לרשת המקומית שלך בלבד; שמור את סיסמת המאגר במקום בטוח, כי אם תאבד אותה לא ניתן יהיה לשחזר את הגיבויים."
